@@ -1,0 +1,1 @@
+{"name":"Local: maxx","url":"d:\\tutorial a\\codes\\DSA LAB 4th sem\\maxx.cpp","tests":[{"id":1771861887411,"input":"3\n1 9 4","output":""},{"id":1771862042700,"input":"10\n5 9 7 3 2 99 56 33 88 4782 ","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\tutorial a\\codes\\DSA LAB 4th sem\\maxx.cpp","group":"local","local":true}

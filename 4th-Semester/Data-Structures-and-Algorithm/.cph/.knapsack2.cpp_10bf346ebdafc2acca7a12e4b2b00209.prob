@@ -1,0 +1,1 @@
+{"name":"Local: knapsack2","url":"d:\\tutorial a\\codes\\DSA LAB 4th sem\\knapsack2.cpp","tests":[{"id":1776798109787,"input":"7\n120 88 60 36 7 12 12\n12 11 10 9 3 4 6\n40","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\tutorial a\\codes\\DSA LAB 4th sem\\knapsack2.cpp","group":"local","local":true}
